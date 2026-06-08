@@ -1,0 +1,20 @@
+# Firebase secret key — NEVER commit this to GitHub
+serviceAccountKey.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Model weights (large files — use Git LFS or keep locally)
+models/*.pth
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
